@@ -14,4 +14,5 @@ Les StructureDefinition sont disponibles ici :
 * Lire tous les Device ayant été modifiés depuis le 22 avril 2022 inclus -->  _https://[server-url]/fhir/Device&lastUpdated=ge2022-04-22_
 
 # CapabilityStatement #
-[CapabilityStatement.json](https://github.com/ansforge/annuaire-sante-api-openfhir/blob/main/metadata/CapabilityStatement.json)
+* [CapabilityStatement.json](https://github.com/ansforge/annuaire-sante-api-openfhir/blob/main/metadata/CapabilityStatement.json)
+* [CapabilityStatement.xml](https://github.com/ansforge/annuaire-sante-api-openfhir/blob/main/metadata/CapabilityStatement.xml)
