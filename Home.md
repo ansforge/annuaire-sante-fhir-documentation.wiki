@@ -12,3 +12,5 @@ Les StructureDefinition sont disponibles ici :
 * Lire tous les Practitioner -->  _https://[server-url]/fhir/Practitioner_
 * Lire tous les HealthcareService -->  _https://[server-url]/fhir/HealthcareService_
 * Lire tous les Device ayant été modifiés depuis le 22 avril 2022 inclus -->  _https://[server-url]/fhir/Device&lastUpdated=ge2022-04-22_
+
+# CapabilityStatement #
