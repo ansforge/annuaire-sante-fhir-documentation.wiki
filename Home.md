@@ -6,12 +6,39 @@ Les StructureDefinition sont disponibles ici :
 * [Github.com/ansforge](https://github.com/ansforge/ModelisationFHIRdesacteursdesante)
 
 # Quelques exemples de  requêtes # 
-* CapabilityStatement -->  _https://[server-url]/fhir/metadata_
-* Lire toutes les Organization -->  _https://[server-url]/fhir/Organization_
-* Lire tous les Device -->  _https://[server-url]/fhir/Device_
-* Lire tous les Practitioner -->  _https://[server-url]/fhir/Practitioner_
-* Lire tous les HealthcareService -->  _https://[server-url]/fhir/HealthcareService_
+**CapabilityStatement :**
+* Tous les paramètres de recherche implémentés sur IRIS DP sont accessibles via le CapabilityStatement
+-->  _https://[server-url]/fhir/metadata?_
+
+**Organization :**
+* Lire toutes les Organization -->  _https://[server-url]/fhir/Organization?_
+
+**Device :**
+* Appel de la ressource Device pour restituer les données correspondant aux activités de soin et équipements sociaux 
+-->  _https://[server-url]/fhir/Device?_
 * Lire tous les Device ayant été modifiés depuis le 22 avril 2022 inclus -->  _https://[server-url]/fhir/Device&lastUpdated=ge2022-04-22_
+
+**Practitioner :**
+* Lire tous les Practitioner 
+-->  _https://[server-url]/fhir/Practitioner?_
+* Appel de la ressource Practitioner correspondant à un PS spécifique à l’aide son identifiant logique
+-->  _https://[server-url]/fhir/Practitioner/003-137167_
+* Rechercher tous les professionnels de santé ayant comme code civilité « MME »
+-->  _https://[server-url]/fhir/Practitioner?name:exact=MME_
+* Rechercher tous les professionnels de santé dont le nom de domaine de leurs messageries sécurisées de santé est « @medecin.mssante.fr »
+-->  _https://[server-url]/fhir/Practitioner?mailbox-mss:contains=@medecin.mssante.fr_
+* Rechercher le PS qui possède comme messagerie sécurisé de santé : monsieur.patate@toystory.mssante.fr
+-->  _https://[server-url]/fhir/Practitioner?mailbox-mss:exact=monsieur.patate@toystory.mssante.fr_
+
+**HealthcareService :**
+* Appel de la ressource HealthcareService pour restituer les données correspondant aux activités de soin et équipements sociaux 
+-->  _https://[server-url]/fhir/HealthcareService?_
+* Appel de la ressource HealthcareService correspondant à une données complémentaire FINESS spécifique à l’aide son identifiant logique
+-->  _https://[server-url]/fhir//HealthcareService/004-19605372?_
+* Obtenir tous les équipements sociaux et activités de soins rattachés à une seule et même structure
+-->  _https://[server-url]/fhir//HealthcareService?organization=001-01-440000719_
+* Rechercher toutes les données complémentaires FINESS dont leurs données ont été mises à jours avant le 18/08/2022
+-->  _https://[server-url]/fhir//HealthcareService?_lastUpdated=le2022-06-18_
 
 # CapabilityStatement #
 * [CapabilityStatement.json](https://github.com/ansforge/annuaire-sante-api-openfhir/blob/main/metadata/CapabilityStatement.json)
