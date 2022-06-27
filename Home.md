@@ -12,6 +12,13 @@ Les StructureDefinition sont disponibles ici :
 
 **Organization :**
 * Lire toutes les Organization -->  _https://[server-url]/fhir/Organization?_
+* Rechercher toutes les structures se trouvant dans la ville de Lyon (code postal : 69002)
+-->  _https://[server-url]/fhir/Organization?address-postalcode:exact=69002_
+* Rechercher toutes les structures possédant un numéro FINESS
+-->  _https://[server-url]/fhir/Organization?identifier=http://finess.sante.gouv.fr%7C_
+* Rechercher tous les établissements publics de santé (code NOS : SA01)
+-->  _https://[server-url]/fhir/Organization?type=https://mos.esante.gouv.fr/NOS/TRE_R02-SecteurActivite/FHIR/TRE-R02-
+SecteurActivite%7CSA01_
 
 **Device :**
 * Appel de la ressource Device pour restituer les données correspondant aux activités de soin et équipements sociaux 
@@ -29,6 +36,8 @@ Les StructureDefinition sont disponibles ici :
 -->  _https://[server-url]/fhir/Practitioner?mailbox-mss:contains=@medecin.mssante.fr_
 * Rechercher le PS qui possède comme messagerie sécurisé de santé : monsieur.patate@toystory.mssante.fr
 -->  _https://[server-url]/fhir/Practitioner?mailbox-mss:exact=monsieur.patate@toystory.mssante.fr_
+* Rechercher tous les PS possédant un numéro RPPS
+-->  _https://[server-url]/fhir/Practitioner?identifier=http://rpps.fr%7C_
 
 **HealthcareService :**
 * Appel de la ressource HealthcareService pour restituer les données correspondant aux activités de soin et équipements sociaux 
