@@ -1,4 +1,4 @@
-Bienvenue sur la FAQ de **annuaire-sante-fhir** !
+Bienvenue sur le Wiki de **annuaire-sante-fhir** !
 
 # Où puis-je trouver les StructureDefinition ? # 
 Les StructureDefinition sont disponibles ici : 
