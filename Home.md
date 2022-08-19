@@ -7,6 +7,6 @@ Les StructureDefinition sont disponibles ici :
 
 # Quels paramètres de recherche sont implémentés sur IRIS DP ? # 
 Tous paramètres de recherche disponibles sont accessibles via le CapabilityStatement : 
-* [CapabilityStatement.json](https://github.com/ansforge/annuaire-sante-fhir-documentation/blob/main/metadata/CapabilityStatement.json)
-* [CapabilityStatement.xml](https://github.com/ansforge/annuaire-sante-fhir-documentation/blob/main/metadata/CapabilityStatement.xml)
+* [CapabilityStatement.json](https://github.com/ansforge/annuaire-sante-fhir-documentation/main/metadata/CapabilityStatement.json)
+* [CapabilityStatement.xml](https://github.com/ansforge/annuaire-sante-fhir-documentation/main/metadata/CapabilityStatement.xml)
 
