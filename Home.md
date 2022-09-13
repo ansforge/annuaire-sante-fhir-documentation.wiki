@@ -10,3 +10,11 @@ Tous paramètres de recherche disponibles sont accessibles via le CapabilityStat
 * [CapabilityStatement.json](https://github.com/ansforge/annuaire-sante-fhir-documentation/tree/main/metadata/CapabilityStatement/CapabilityStatement.json)
 * [CapabilityStatement.xml](https://github.com/ansforge/annuaire-sante-fhir-documentation/tree/main/metadata/CapabilityStatement/CapabilityStatement.xml)
 
+# Où puis-je trouver le nom du Practitionner ? #
+Le nom et le prénom d'exercice du PS sont restitués au niveau de la ressource PractitionerRole. 
+La recherche par nom et par prénom ne peut se faire que sur la ressource practitionerRole en utilisant le paramètre "name" pour le prénom 
+et/ou le nom, "given" sur le prénom ou "family" sur le nom de famille. 
+
+# Pourquoi le nom et le prénom ne sont pas présents dans la ressource Practitioner ? #
+Dans la ressource Practitioner : c'est le nom et le prénom d'usage de la personne provenant de son état civil qui sont présents or 
+ces données ne sont pas publiques donc pas restituées pas IRIS DP. Ces données seront présentes dans le service données à accès restreint.
