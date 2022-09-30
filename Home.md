@@ -17,4 +17,4 @@ et/ou le nom, "given" sur le prénom ou "family" sur le nom de famille.
 
 # Pourquoi le nom et le prénom ne sont pas présents dans la ressource Practitioner ? #
 Dans la ressource Practitioner : c'est le nom et le prénom d'usage de la personne provenant de son état civil qui sont présents or 
-ces données ne sont pas publiques donc pas restituées pas IRIS DP. Ces données seront présentes dans le service données à accès restreint.
+ces données ne sont pas publiques donc pas restituées par IRIS DP. Ces données seront présentes dans le service données à accès restreint.
