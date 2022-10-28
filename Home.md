@@ -18,3 +18,24 @@ et/ou le nom, "given" sur le prénom ou "family" sur le nom de famille.
 # Pourquoi le nom et le prénom ne sont pas présents dans la ressource Practitioner ? #
 Dans la ressource Practitioner : c'est le nom et le prénom d'usage de la personne provenant de son état civil qui sont présents or 
 ces données ne sont pas publiques donc pas restituées par IRIS DP. Ces données seront présentes dans le service données à accès restreint.
+
+# Que signifie le code IDNST?
+Dans la resource Organization dans identifier, on a le code : IDNST qu'est ce qu'il signifie ?
+
+      {
+        "use": "official",
+        "type": {
+          "coding": [
+            {
+              "system": "[http://interopsante.org/CodeSystem/fr-v2-0203"](http://interopsante.org/CodeSystem/fr-v2-0203%22),
+              "code": "IDNST"
+            }
+          ]
+        },
+        "system": "urn:oid:1.2.250.1.71.4.2.2",
+        "value": "001604103000"
+      },
+
+IDNST : IDentification Nationale de la STructure  
+Correspondance dans le MOS : idNat_Struct (https://mos.esante.gouv.fr/4.html#_f6152a96-2f8f-4f69-89f5-18f024d4b4d8)
+Mise en correspondance FHIR R4: Organization.identifier
