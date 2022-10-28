@@ -19,8 +19,8 @@ et/ou le nom, "given" sur le prénom ou "family" sur le nom de famille.
 Dans la ressource Practitioner : c'est le nom et le prénom d'usage de la personne provenant de son état civil qui sont présents or 
 ces données ne sont pas publiques donc pas restituées par IRIS DP. Ces données seront présentes dans le service données à accès restreint.
 
-# Que signifie le code IDNST?
-Dans la resource Organization dans identifier, on a le code : IDNST qu'est ce qu'il signifie ?
+# Que signifie le code IDNST dans la ressource Organization?
+Dans la ressource Organization dans identifier, on a le code : IDNST qu'est ce qu'il signifie ?
 
       {
         "use": "official",
