@@ -39,3 +39,8 @@ Dans la ressource Organization dans identifier, on a le code : IDNST qu'est ce q
 IDNST : IDentification Nationale de la STructure  
 Correspondance dans le MOS : idNat_Struct (https://mos.esante.gouv.fr/4.html#_f6152a96-2f8f-4f69-89f5-18f024d4b4d8)
 Mise en correspondance FHIR R4: Organization.identifier
+
+# Puis-je trier les résultats retournés par l'API? 
+Non, nous prenons pas en charge le paramètre _sort
+ 
+
