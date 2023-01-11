@@ -43,4 +43,5 @@ Mise en correspondance FHIR R4: Organization.identifier
 # Puis-je trier les résultats retournés par l'API? 
 Non, nous prenons pas en charge le paramètre _sort
  
-
+# Est-ce que le lien « Next » que nous avons dans la réponse paginée à une requête porte le contexte de toute la requête ?  
+Oui, consultez ce lien pour plus d'information https://github.com/ansforge/annuaire-sante-fhir-serveur/blob/main/docs/technical-notes/search-consistency.md
